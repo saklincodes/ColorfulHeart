@@ -1,0 +1,18 @@
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
